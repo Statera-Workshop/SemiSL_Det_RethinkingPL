@@ -1,0 +1,17 @@
+{
+ "name": "semidet_rethinking_pl",
+ "group": "SEMISL_A",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "mAP50 not above the supervised-only reference",
+ "metric": "val mAP50 (Car, Pedestrian, Cyclist)",
+ "value": 0.2354,
+ "chance": 0.322,
+ "first10_loss": 2.55809,
+ "last10_loss": 0.24837,
+ "gpu_h": 0.065,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 19:44",
+ "notes": "Rethinking Pseudo Labels (Li et al. 2022) reduced: certainty-aware pseudo labels - teacher boxes >= 0.3 weighted by score x localisation certainty (IoU with the best same-class box predicted on the flipped image, flipped back), kept when the weight >= 0.3; per-class re-weighting by inverse pseudo-label frequency; 501 labelled / 4510 unlabelled / 2470 val frames; 6000 steps, evaluated with the EMA teacher; seed 777"
+}
